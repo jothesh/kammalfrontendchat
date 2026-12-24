@@ -1,5 +1,6 @@
 const name = (prompt("Enter your name") || "Guest").trim().slice(0, 40);
-const socket = io();
+const chatServerUrl = window.CHAT_SERVER_URL || `${window.location.protocol}//${window.location.hostname}:3000/chat`;
+const socket = io(chatServerUrl);
 
 const messageBox = document.querySelector(".message-box");
 const messageInput = document.querySelector("#text-input");
