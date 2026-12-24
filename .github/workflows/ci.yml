@@ -15,4 +15,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node --check index2.js
+      - run: node --check index.js && node --check index2.js
